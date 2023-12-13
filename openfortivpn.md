@@ -15,5 +15,7 @@ https://github.com/macports/macports-base/releases/download/v2.8.1/MacPorts-2.8.
 ## Ubuntu
 
 `sudo apt install gcc automake autoconf libssl-dev make pkg-config`
+
 And then install openfortivpn
+
 `sudo apt install openfortivpn`
